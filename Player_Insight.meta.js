@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Player Insight 4.0.0 (777 / Vegas)
 // @namespace    player-insight-stage2-stable-4
-// @version      4.1.1
-// @description  Player Insight 4.1.1 — Journal Compatibility Hotfix.
+// @version      4.1.2
+// @description  Player Insight 4.1.2 — VIP phone directory-only guard.
 // @updateURL    https://raw.githubusercontent.com/mykamalbest-ship-it/player-insight-download/main/Player_Insight.meta.js
 // @downloadURL  https://raw.githubusercontent.com/mykamalbest-ship-it/player-insight-download/main/Player_Insight.user.js
 // @match        https://admin.777.ua/*
