@@ -1,10 +1,8 @@
 // ==UserScript==
 // @name         Player Insight 4.0.0 (777 / Vegas)
 // @namespace    player-insight-stage2-stable-4
-// @version      4.1.1
-// @description  Player Insight 4.1.1 — Journal Compatibility Hotfix.
-// @updateURL    https://raw.githubusercontent.com/mykamalbest-ship-it/player-insight-download/main/Player_Insight.meta.js
-// @downloadURL  https://raw.githubusercontent.com/mykamalbest-ship-it/player-insight-download/main/Player_Insight.user.js
+// @version      4.1.4
+// @description  Player Insight 4.1.4 — CCDEP VIP phone sync; dark journal row fix.
 // @match        https://admin.777.ua/*
 // @match        https://admin.vegas.ua/*
 // @match        https://app.intercom.com/a/inbox/w4kogua5/*
