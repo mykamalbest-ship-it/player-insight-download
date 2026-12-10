@@ -1,18 +1,20 @@
 // ==UserScript==
 // @name         Player Insight 4.0.0 (777 / Vegas)
 // @namespace    player-insight-stage2-stable-4
-// @version      4.1.4
-// @description  Player Insight 4.1.4 — CCDEP VIP phone sync; dark journal row fix.
+// @version      4.1.5
+// @description  Player Insight 4.1.5 — Admin Overdrive, Background Queue & Journal Size Lock.
 // @match        https://admin.777.ua/*
 // @match        https://admin.vegas.ua/*
 // @match        https://app.intercom.com/a/inbox/w4kogua5/*
 // @run-at       document-start
 // @noframes
 // @grant        GM_getValue
+// @grant        GM_listValues
 // @grant        GM_setValue
 // @grant        GM_deleteValue
 // @grant        GM_addValueChangeListener
 // @grant        GM_removeValueChangeListener
+// @grant        GM_openInTab
 // @grant        GM_xmlhttpRequest
 // @connect      docs.google.com
 // @connect      googleusercontent.com
